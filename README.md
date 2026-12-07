@@ -17,7 +17,7 @@ The Shahram File is my personal portfolio, presented as a case file instead of a
 
 ## Demo
 
-Live site: **[the-shahram-file.vercel.app](https://the-shahram-file.vercel.app)**
+Live site: **[shahramshafiq.me](https://shahramshafiq.me)**
 
 Scroll to break the seal on the evidence room door, or use the Skip Intro button to go straight to the board.
 
