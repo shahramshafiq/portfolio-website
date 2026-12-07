@@ -1,5 +1,6 @@
 {
   "redirects": [
+    { "source": "/", "destination": "https://shahramshafiq.me/", "permanent": false },
     { "source": "/:path*", "destination": "https://shahramshafiq.me/:path*", "permanent": false }
   ]
 }
